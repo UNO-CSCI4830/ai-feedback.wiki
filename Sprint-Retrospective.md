@@ -1,0 +1,1 @@
+The total time talking about the two sprints after it was finalized is about an hour just to talk about improvements and what needs to get done for each team in what time.
