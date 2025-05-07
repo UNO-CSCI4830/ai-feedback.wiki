@@ -1,0 +1,1 @@
+For each sprint each team member needs to create a 2-3 minute video about the project and what they did. Once the video is made send it to the Group Leader (Dan) in whatever form as long as he gets the mp4 where it will be edited and submitted
